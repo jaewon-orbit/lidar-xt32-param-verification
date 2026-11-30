@@ -65,9 +65,9 @@ Details: [GAP-007](docs/02_gap_analysis.md), [L2 evidence](docs/evidence/l2-run-
 | 5 | **GAP-013**: equal start and end FoV angles produce the full 360° scan, identical to FoV 0 to 360. The user docs do not state this rule | [L3 replay](docs/evidence/l3-replay-2026-11-23.md), TC-FOV-011 |
 | 6 | **GAP-006**: the first analysis was wrong and was corrected. The driver does check `cut_angle` against the FoV at startup; only the schema lacks the rule | [GAP analysis](docs/02_gap_analysis.md), TC-FOV-010 |
 
-![FoV result on the replayed XT32 recording](docs/figures/fov_top_view.png)
+![FoV cases on the replayed XT32 recording in RViz2](docs/figures/rviz_fov_overview.png)
 
-*FoV settings applied to the replayed XT32 recording (L3). Data: nebula test data `decoder_ground_truth/xt32` at commit 4e02244, Apache-2.0.*
+*Output of the nebula driver on the replayed XT32 recording (L3), shown in RViz2. From the top left: TC-FOV-001, TC-FOV-010 (rejected), TC-FOV-002, TC-FOV-003, TC-FOV-011. The orange sector and the text are an overlay drawn from the parameters the driver accepted. Viewed on Ubuntu 22.04 with ROS 2 Humble and RViz2, nebula built from source at commit 4e02244. Setup and one screenshot per case: [L3 evidence](docs/evidence/l3-replay-2026-11-23.md#rviz2-view). Data: nebula test data `decoder_ground_truth/xt32` at commit 4e02244, Apache-2.0.*
 
 ## Test automation (pytest)
 
