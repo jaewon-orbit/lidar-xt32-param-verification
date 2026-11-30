@@ -65,9 +65,21 @@ Details: [GAP-007](docs/02_gap_analysis.md), [L2 evidence](docs/evidence/l2-run-
 | 5 | **GAP-013**: equal start and end FoV angles produce the full 360° scan, identical to FoV 0 to 360. The user docs do not state this rule | [L3 replay](docs/evidence/l3-replay-2026-11-23.md), TC-FOV-011 |
 | 6 | **GAP-006**: the first analysis was wrong and was corrected. The driver does check `cut_angle` against the FoV at startup; only the schema lacks the rule | [GAP analysis](docs/02_gap_analysis.md), TC-FOV-010 |
 
-![FoV cases on the replayed XT32 recording in RViz2](docs/figures/rviz_fov_overview.png)
+<table>
+  <tr>
+    <td align="center"><img src="docs/figures/rviz_tc_fov_001.png" alt="TC-FOV-001 in RViz2"><br>TC-FOV-001, FoV 0 to 360</td>
+    <td align="center"><img src="docs/figures/rviz_tc_fov_010.png" alt="TC-FOV-010 in RViz2"><br>TC-FOV-010, cut_angle 360 (rejected)</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/figures/rviz_tc_fov_002.png" alt="TC-FOV-002 in RViz2"><br>TC-FOV-002, FoV 90 to 315</td>
+    <td align="center"><img src="docs/figures/rviz_tc_fov_003.png" alt="TC-FOV-003 in RViz2"><br>TC-FOV-003, FoV 270 to 90</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="docs/figures/rviz_tc_fov_011.png" width="50%" alt="TC-FOV-011 in RViz2"><br>TC-FOV-011, FoV 90 to 90 (equal angles)</td>
+  </tr>
+</table>
 
-*Output of the nebula driver on the replayed XT32 recording (L3), shown in RViz2. From the top left: TC-FOV-001, TC-FOV-010 (rejected), TC-FOV-002, TC-FOV-003, TC-FOV-011. The orange sector and the text are an overlay drawn from the parameters the driver accepted. Viewed on Ubuntu 22.04 with ROS 2 Humble and RViz2, nebula built from source at commit 4e02244. Setup and one screenshot per case: [L3 evidence](docs/evidence/l3-replay-2026-11-23.md#rviz2-view). Data: nebula test data `decoder_ground_truth/xt32` at commit 4e02244, Apache-2.0.*
+*Output of the nebula driver on the replayed XT32 recording (L3), shown in RViz2. The orange sector and the text are an overlay drawn from the parameters the driver accepted. Viewed on Ubuntu 22.04 with ROS 2 Humble and RViz2, nebula built from source at commit 4e02244. Setup and one screenshot per case: [L3 evidence](docs/evidence/l3-replay-2026-11-23.md#rviz2-view). Data: nebula test data `decoder_ground_truth/xt32` at commit 4e02244, Apache-2.0.*
 
 ## Test automation (pytest)
 
