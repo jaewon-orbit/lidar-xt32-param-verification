@@ -67,15 +67,15 @@ Details: [GAP-007](docs/02_gap_analysis.md), [L2 evidence](docs/evidence/l2-run-
 
 <table>
   <tr>
-    <td align="center"><img src="docs/figures/rviz_tc_fov_001.png" alt="TC-FOV-001 in RViz2"><br>TC-FOV-001, FoV 0 to 360</td>
-    <td align="center"><img src="docs/figures/rviz_tc_fov_010.png" alt="TC-FOV-010 in RViz2"><br>TC-FOV-010, cut_angle 360 (rejected)</td>
+    <td align="center" width="50%"><img src="docs/figures/rviz_tc_fov_001.png" width="420" alt="TC-FOV-001 in RViz2"><br>TC-FOV-001, FoV 0 to 360</td>
+    <td align="center" width="50%"><img src="docs/figures/rviz_tc_fov_010.png" width="420" alt="TC-FOV-010 in RViz2"><br>TC-FOV-010, cut_angle 360 (rejected)</td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/figures/rviz_tc_fov_002.png" alt="TC-FOV-002 in RViz2"><br>TC-FOV-002, FoV 90 to 315</td>
-    <td align="center"><img src="docs/figures/rviz_tc_fov_003.png" alt="TC-FOV-003 in RViz2"><br>TC-FOV-003, FoV 270 to 90</td>
+    <td align="center" width="50%"><img src="docs/figures/rviz_tc_fov_002.png" width="420" alt="TC-FOV-002 in RViz2"><br>TC-FOV-002, FoV 90 to 315</td>
+    <td align="center" width="50%"><img src="docs/figures/rviz_tc_fov_003.png" width="420" alt="TC-FOV-003 in RViz2"><br>TC-FOV-003, FoV 270 to 90</td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><img src="docs/figures/rviz_tc_fov_011.png" width="50%" alt="TC-FOV-011 in RViz2"><br>TC-FOV-011, FoV 90 to 90 (equal angles)</td>
+    <td align="center" colspan="2"><img src="docs/figures/rviz_tc_fov_011.png" width="420" alt="TC-FOV-011 in RViz2"><br>TC-FOV-011, FoV 90 to 90 (equal angles)</td>
   </tr>
 </table>
 
